@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/((?!uploads|images|css|js|_redirects|favicon\\.ico|favicon\\.png|\\.html).*)", "destination": "/index.html" }
+  ]
+}
